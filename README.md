@@ -6,11 +6,9 @@
 
 <img src="assets/profile_ascii_portrait.png" width="720" alt="Red and black ASCII-inspired profile portrait" />
 
-<p>
-  <img src="https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-C7372C?style=for-the-badge&labelColor=191211" alt="Status: always learning" />
-  <img src="https://img.shields.io/badge/FOCUS-BUILDING-710D0B?style=for-the-badge&labelColor=191211" alt="Focus: building" />
-  <img src="https://img.shields.io/badge/MINDSET-CURIOSITY-4A4743?style=for-the-badge&labelColor=191211" alt="Mindset: curiosity" />
-</p>
+![Always Learning](https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-C7372C?style=for-the-badge&labelColor=191211)
+![Building](https://img.shields.io/badge/FOCUS-BUILDING-710D0B?style=for-the-badge&labelColor=191211)
+![Curiosity](https://img.shields.io/badge/MINDSET-CURIOSITY-4A4743?style=for-the-badge&labelColor=191211)
 
 [![GitHub](https://img.shields.io/badge/GITHUB-VISIT_PROFILE-191211?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi)
 [![Repositories](https://img.shields.io/badge/EXPLORE-MY_REPOSITORIES-C7372C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi?tab=repositories)
@@ -22,24 +20,25 @@
 ## <span style="color:#C7372C">▌ 01</span> SYSTEM INTRODUCTION
 
 ```text
-┌──[ THASRIF@GITHUB ]──────────────────────────────────────┐
-│                                                          │
-│  $ whoami                                                │
-│  > Software engineering learner and developer           │
-│                                                          │
-│  $ interests                                             │
-│  > Artificial Intelligence                               │
-│  > Robotics                                              │
-│  > Cybersecurity                                         │
-│  > Software Development                                  │
-│                                                          │
-│  $ mission                                               │
-│  > Learn deeply. Build consistently. Improve constantly.│
-│                                                          │
-│  $ status                                                │
-│  > Exploring, experimenting and creating...              │
-│                                                          │
-└──────────────────────────────────────────────────────────┘
+┌──[ THASRIF@GITHUB ]──────────────────────────────────┐
+│                                                      │
+│  $ whoami                                            │
+│  > Software Engineering Learner & Developer          │
+│                                                      │
+│  $ interests                                         │
+│  > Artificial Intelligence                           │
+│  > Robotics                                          │
+│  > Cybersecurity                                     │
+│  > Software Development                              │
+│                                                      │
+│  $ mission                                           │
+│  > Learn deeply. Build consistently.                 │
+│  > Improve constantly.                               │
+│                                                      │
+│  $ status                                            │
+│  > Exploring, experimenting and creating...          │
+│                                                      │
+└──────────────────────────────────────────────────────┘
 ```
 
 I enjoy exploring technology, developing software, and turning ideas into practical projects. I'm especially interested in the intersection of software engineering, artificial intelligence, robotics, and cybersecurity.
@@ -50,24 +49,17 @@ I enjoy exploring technology, developing software, and turning ideas into practi
 
 ## <span style="color:#C7372C">▌ 02</span> DEVELOPER PROFILE
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-**`// PROFILE`**
+### `// CORE PROFILE`
 
 | FIELD         | DETAILS                      |
 | :------------ | :--------------------------- |
-| Role          | Software engineering learner |
-| Main language | Python                       |
-| Development   | Web and software             |
-| Interests     | AI and robotics              |
+| Role          | Software Engineering Learner |
+| Main Language | Python                       |
+| Development   | Web & Software               |
+| Interests     | AI & Robotics                |
 | Environment   | Windows · VS Code            |
 
-    </td>
-    <td width="50%" valign="top">
-
-**`// WORKING MINDSET`**
+### `// WORKING MINDSET`
 
 ```python
 while learning:
@@ -84,18 +76,13 @@ while learning:
 - Creativity
 - Problem-solving
 
-      </td>
-
-    </tr>
-  </table>
-
 ---
 
 ## <span style="color:#C7372C">▌ 03</span> CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-[![Thasrif's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Thasrif-AlGhazi&bg_color=191211&color=D6D7D2&line=C7372C&point=C7372C&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY)](https://github.com/Thasrif-AlGhazi)
+[![Thasrif's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Thasrif-AlGhazi&bg_color=191211&color=D6D7D2&line=C7372C&point=C7372C&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY)](https://github.com/Thasrif-AlGhazi)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Thasrif-AlGhazi&theme=dark&background=191211&ring=C7372C&fire=C7372C&currStreakLabel=D6D7D2&sideLabels=94938F&dates=94938F&hide_border=true)](https://github.com/Thasrif-AlGhazi)
 
@@ -105,52 +92,44 @@ while learning:
 
 ## <span style="color:#C7372C">▌ 04</span> TECH ARSENAL
 
-**01 — Programming languages**
+### `01 / PROGRAMMING LANGUAGES`
 
-<p>
-  <img src="https://img.shields.io/badge/Python-C7372C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-191211?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-C7372C?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-191211?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-C7372C?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/C%23-191211?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/PHP-C7372C?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/SQL_Server-191211?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-</p>
+![Python](https://img.shields.io/badge/Python-C7372C?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-191211?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-C7372C?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-191211?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-C7372C?style=for-the-badge&logo=css3&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-191211?style=for-the-badge&logo=csharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-C7372C?style=for-the-badge&logo=php&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-191211?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-**02 — Development tools**
+### `02 / DEVELOPMENT TOOLS`
 
-<p>
-  <img src="https://img.shields.io/badge/Git-C7372C?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-191211?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-C7372C?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-  <img src="https://img.shields.io/badge/Figma-191211?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Spring_Boot-C7372C?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-</p>
+![Git](https://img.shields.io/badge/Git-C7372C?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-191211?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-C7372C?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-191211?style=for-the-badge&logo=figma&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-C7372C?style=for-the-badge&logo=springboot&logoColor=white)
 
-**03 — Creative tools**
+### `03 / CREATIVE TOOLS`
 
-<p>
-  <img src="https://img.shields.io/badge/Premiere_Pro-191211?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Premiere Pro" />
-  <img src="https://img.shields.io/badge/After_Effects-C7372C?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="After Effects" />
-  <img src="https://img.shields.io/badge/Photoshop-191211?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
-  <img src="https://img.shields.io/badge/DaVinci_Resolve-C7372C?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
-</p>
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-191211?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+![After Effects](https://img.shields.io/badge/After_Effects-C7372C?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-191211?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-C7372C?style=for-the-badge&logo=davinciresolve&logoColor=white)
 
 ---
 
 ## <span style="color:#C7372C">▌ 05</span> PROJECT DATABASE
 
 ```text
-┌──[ THASRIF@PROJECTS ]────────────────────────────────────┐
-│  SCANNING PUBLIC REPOSITORIES...                         │
-│  03 FEATURED PROJECTS FOUND                              │
-└──────────────────────────────────────────────────────────┘
+┌──[ THASRIF@PROJECTS ]─────────────────────────────────┐
+│                                                      │
+│  SCANNING PUBLIC REPOSITORIES...                     │
+│  03 FEATURED PROJECTS FOUND                          │
+│                                                      │
+└──────────────────────────────────────────────────────┘
 ```
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
 
 ### `01 / PYTHON JOURNEY`
 
@@ -162,10 +141,7 @@ A hands-on Python learning repository documenting my progress through programmin
 
 `Variables` `Functions` `Loops` `Lists` `Logic` `Searching`
 
-[![View repository](https://img.shields.io/badge/VIEW_REPOSITORY-C7372C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi/100DaysOfPython)
-
-    </td>
-    <td width="50%" valign="top">
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-C7372C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi/100DaysOfPython)
 
 ### `02 / LITTLE LEMON`
 
@@ -177,36 +153,25 @@ A frontend website project organized with HTML, CSS, and JavaScript files, inclu
 
 `HTML` `CSS` `JavaScript`
 
-[![View repository](https://img.shields.io/badge/VIEW_REPOSITORY-191211?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi/Little-Lemon)
-
-    </td>
-
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-191211?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi/Little-Lemon)
 
 ### `03 / DEVELOPER PORTFOLIO`
 
 **Thasrif-AlGhazi**
 
-My GitHub profile repository: a personal developer space featuring this custom profile README and red-and-black ASCII-inspired portrait artwork.
+My personal GitHub profile repository featuring this custom README, developer information, and red-and-black ASCII-inspired portrait artwork.
 
 **BUILT WITH**
 
 `Markdown` `GitHub` `HTML`
 
-[![View repository](https://img.shields.io/badge/VIEW_REPOSITORY-C7372C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi/Thasrif-AlGhazi)
-
-    </td>
-
-  </tr>
-</table>
+[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-C7372C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi/Thasrif-AlGhazi)
 
 ---
 
 ## <span style="color:#C7372C">▌ 06</span> AREAS OF EXPLORATION
 
-| AREA                         | WHAT I'M EXPLORING                         |
+| AREA                         | FOCUS                                      |
 | :--------------------------- | :----------------------------------------- |
 | `01` Artificial Intelligence | Machine learning and intelligent systems   |
 | `02` Robotics                | Automation and intelligent machines        |
@@ -219,9 +184,9 @@ My GitHub profile repository: a personal developer space featuring this custom p
 
 <div align="center">
 
-[![GitHub Profile](https://img.shields.io/badge/OPEN_GITHUB_PROFILE-C7372C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi)
+[![Open GitHub Profile](https://img.shields.io/badge/OPEN_GITHUB_PROFILE-C7372C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi)
 
-[![All repositories](https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-191211?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi?tab=repositories)
+[![Browse Repositories](https://img.shields.io/badge/BROWSE_ALL_REPOSITORIES-191211?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thasrif-AlGhazi?tab=repositories)
 
 </div>
 
@@ -230,13 +195,13 @@ My GitHub profile repository: a personal developer space featuring this custom p
 <div align="center">
 
 ```text
-╔══════════════════════════════════════════════════════════╗
-║                                                          ║
-║          THE FUTURE IS BUILT, NOT WAITED FOR.            ║
-║                                                          ║
-║                 [ SYSTEM: OPERATIONAL ]                  ║
-║                                                          ║
-╚══════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════╗
+║                                                      ║
+║         THE FUTURE IS BUILT, NOT WAITED FOR.         ║
+║                                                      ║
+║                [ SYSTEM: OPERATIONAL ]               ║
+║                                                      ║
+╚══════════════════════════════════════════════════════╝
 ```
 
 **`THASRIF-AL_GHAZI // END OF TRANSMISSION`**
